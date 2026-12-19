@@ -1,0 +1,17 @@
+- insert:
+    - id: mcp-server-drawio
+      name: '@deepseek-ai/dsh-mcp-manager/server'
+      config:
+        serverName: drawio
+        transport: stdio
+        command: npx
+        args:
+          - '-y'
+          - '@drawio/mcp@1.15.0'
+        # Resolve the default DSH workspace at mount time so the bundle has no
+        # machine-specific path. Falls back to the user's home directory.
+        cwd: !!js "(function () { var p = process.getBuiltinModule('node:path'); var home = process.getBuiltinModule('node:os').homedir(); var fallback = p.join(home, 'Documents', 'deepseek-harness', 'default-workspace'); return process.getBuiltinModule('node:fs').existsSync(fallback) ? fallback : home; })()"
+        env:
+          DRAWIO_BROWSER: 'off'
+        startupTimeoutMs: 60000
+        toolCallTimeoutMs: 120000

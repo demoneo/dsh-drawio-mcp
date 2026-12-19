@@ -1,0 +1,26 @@
+{
+  "name": "@local/drawio-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Connects DSH to the official draw.io MCP server for editable architecture diagrams, flowcharts, and other proposal visuals.",
+  "type": "module",
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

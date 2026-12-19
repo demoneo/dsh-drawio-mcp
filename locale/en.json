@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "draw.io diagrams",
+    "description": "Connects the official draw.io MCP server so the agent can create and edit native, editable .drawio diagrams: flowcharts, architecture and network diagrams, UML, ER, mind maps, timelines, and wireframes. Supports draw.io XML, CSV, and Mermaid input, searches more than 10,000 shapes (including AWS, Azure, GCP, Kubernetes, Cisco, and SAP icons), and reads or updates pages in local .drawio files. The server runs locally through npx with your permissions; Node.js and network access are needed for the first launch. Shape search and automatic layout may fetch assets from draw.io's CDN. Browser opening is disabled here: open_* tools return an app.diagrams.net link instead, and create_drawio_file saves a local .drawio file. Toggle it in Plugins or under Connectors > Custom MCP servers."
+  }
+}

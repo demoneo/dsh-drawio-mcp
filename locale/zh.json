@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "draw.io 绘图",
+    "description": "接入 draw.io 官方 MCP 服务，让智能体生成和编辑原生可编辑的 .drawio 图表：流程图、架构图、网络拓扑、UML、ER 图、思维导图、时间线和线框图。支持 draw.io XML、CSV 和 Mermaid 输入，可搜索 10,000 多个图形（含 AWS、Azure、GCP、Kubernetes、Cisco、SAP 图标），并可读取或修改本地 .drawio 文件的页面。服务通过 npx 在本机以当前用户权限运行，首次启动需要 Node.js 和网络。搜索图形或自动布局时可能从 draw.io 的 CDN 获取资源。此处已关闭自动打开浏览器：open_* 工具只返回 app.diagrams.net 链接，保存请使用 create_drawio_file。可在「插件」或「连接器 > 自定义 MCP 服务器」中开关。"
+  }
+}
